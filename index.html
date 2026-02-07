@@ -1,0 +1,54 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+         <div class="calculator">
+        <input id="inputin" disabled type="text" placeholder="0">
+
+        <table id="calculator">
+            <div>
+                <button class="ac" onclick="clearDisplay('')">AC</button>
+                <button class="del" onclick="delee('')">Del</button>
+                <button class="per" onclick="greet('%')"> %</button>
+                <button class="devid" onclick="greet('/')">/</button>
+            </div>
+
+             <div>
+                <button onclick="greet(7)">7</button>
+                <button onclick="greet(8)">8</button>
+                <button onclick="greet(9)">9</button>
+                <button class="multi" onclick="greet('*')">*</button>
+            </div>
+
+             <div>
+                <button onclick="greet(4)">4</button>
+                <button onclick="greet(5)">5</button>
+                <button onclick="greet(6)">6</button>
+                <button class="mines" onclick="greet('-')">-</button>
+            </div>
+
+             <div>
+                <button onclick="greet(1)">1</button>
+                <button onclick="greet(2)">2</button>
+                <button onclick="greet(3)">3</button>
+                <button class="addv" onclick="greet('+')">+</button>
+            </div>
+
+             <div>
+                <button onclick="greet('00')">00</button>
+                <button onclick="greet(0)">0</button>
+                <button class="point" onclick="greet('.')">.</button>
+                <button class="equalBtn" onclick="calcul('error')"><b>=</b></button>
+            </div>
+        </table>
+        
+    </div>
+     
+</body>
+<script src="app.js"></script>
+</html>
